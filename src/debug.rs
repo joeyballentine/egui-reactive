@@ -29,8 +29,8 @@ pub struct Options {
     /// When non-zero, each region that would replay instead re-runs once every
     /// `verify_every` frames, and its fresh output is compared with the
     /// recording. A difference means the closure depends on something that is
-    /// not in its props or a signal; it is logged with `log::warn!` and kept in
-    /// [`violations`]. Costs one region run per region per `verify_every` frames.
+    /// not in its props or a signal; it is logged with `log::warn!` and kept for
+    /// [`take_violations`]. Costs one region run per region per `verify_every` frames.
     pub verify_every: u32,
 
     /// Keep a [`RegionReport`] per region for [`regions`], without the overlay.
