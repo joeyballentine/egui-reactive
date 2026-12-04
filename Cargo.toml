@@ -9,7 +9,7 @@ repository = "https://github.com/joeyballentine/egui-reactive"
 readme = "README.md"
 keywords = ["egui", "gui", "reactive", "signals", "memoization"]
 categories = ["gui"]
-exclude = ["docs/images/*", ".github/*"]
+exclude = ["docs/images/*", ".github/*", ".vvd/*"]
 
 [dependencies]
 egui = "0.38.0"

@@ -1,0 +1,11 @@
+[test]
+run = "cargo test"
+description = "Unit, integration and README doctests"
+
+[lint]
+run = 'cargo fmt --check && cargo clippy --all-targets -- -D warnings && RUSTDOCFLAGS="-D warnings" cargo doc --no-deps'
+description = "fmt, clippy and rustdoc checks, as in CI"
+
+[package-check]
+run = "cargo publish --dry-run"
+description = "Package and verify the crate without uploading"
