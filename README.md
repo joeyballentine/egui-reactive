@@ -11,12 +11,12 @@ egui runs all of your UI code on every frame it paints, and any mouse move paint
 
 ## Install
 
-Requires Rust 1.95 and egui 0.38. The crate is not published on crates.io. Add it from a checkout:
+Requires Rust 1.95 and egui 0.38.
 
 ```toml
 [dependencies]
 egui = "0.38"
-egui_reactive = { path = "../egui_reactive" }
+egui_reactive = "0.1"
 ```
 
 ## Usage
@@ -242,3 +242,7 @@ cargo test --test readme_image -- --ignored       # regenerates docs/images/*.pn
 ```
 
 The image tests need a wgpu adapter. In a container, install `mesa-vulkan-drivers` (lavapipe).
+
+## License
+
+Licensed under either of [Apache License, Version 2.0](LICENSE-APACHE) or [MIT license](LICENSE-MIT), at your option.
