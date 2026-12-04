@@ -7,7 +7,7 @@ egui runs all of your UI code on every frame it paints, and any mouse move paint
 - **Fewer frames.** A `Signal` wakes the UI only when its value changes and can coalesce bursts of updates, so background threads stop forcing repaints.
 - **Cheaper frames.** A memo region runs its closure once, records what it painted, and replays the recording on later frames, as ready-made meshes once it has settled. It runs again when its props change, a signal it read changes, its width or style changes, or the user is interacting with it. Signal reads are tracked automatically.
 
-![A grid of weather-station cards, each showing temperature, humidity and wind, two with a gust alarm and a Silence button](docs/images/stations.png)
+![A grid of weather-station cards, each showing temperature, humidity and wind, three with a gust alarm and a Silence button](docs/images/stations.png)
 
 ## Install
 
